@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, rgb(84, 255, 84),rgb(44, 204, 44),rgb(0, 151, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.header .card1 {
+    width: 320px;
+    height: 460px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+
+}
+
+.header .card2 {
+    position: absolute;
+    top: 210px;
+    width: 300px;
+    height: 250px;
+    background-color: rgb(136, 218, 136);
+    border-radius: 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    z-index: 1;
+}
+
+.header .card3 {
+    z-index: 1;
+    position: absolute;
+    bottom: 210px;
+    width: 300px;
+    height: 100px;
+    background-color: rgb(136, 218, 136);
+    border-radius: 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    
+}
+.card2 .img{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.card2 .img img{
+    height: 150px;
+}
+
+.card2 .name{
+    text-align: center;
+    position: relative;
+    bottom: 30px;
+}
+.card2 .name h1{
+    color: white;
+    font-size: 20px;
+    letter-spacing: 1.2px;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+}
+
+.card2 .name p{
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+}
+
+
+.card3 .connections{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 37px;
+    font-size: 30px;
+}
+
+
+
+.info{
+    position: relative;
+    top: 220px;
+    padding: 25px;
+    
+    color: rgb(106, 194, 106) ;
+}
+.icons{
+    font-size: 30px;
+    display: inline-block;
+    padding: 10px;
+}
+
+.data{
+    font-size: 10px;
+    display: inline-block;
+    padding: 10px;
+}
+
+.connections i:hover{
+    color:white;
+    transform: scale(1.5);
+}
